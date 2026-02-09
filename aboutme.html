@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sea-Tech | Marketplace Komponen PC</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      .bg-sea-blue {
+        background-color: #0077be;
+      }
+      .text-sea-blue {
+        color: #0077be;
+      }
+    </style>
+  </head>
+  <body class="bg-blue-50">
+    <!-- NAVBAR -->
+    <nav class="bg-sea-blue p-4 text-white shadow-lg sticky top-0 z-50">
+      <div class="container mx-auto flex justify-between items-center">
+        <h1 class="text-2xl font-bold">SEA-TECH</h1>
+        <div class="flex space-x-6">
+          <a href="index.html" class="underline font-semibold">Home</a>
+          <a href="build-guide.html" class="hover:underline">Build Guide</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HEADER -->
+    <header class="bg-blue-100 py-12 text-center border-b">
+      <h2 class="text-4xl font-extrabold text-sea-blue">Rakit PC Impianmu</h2>
+      <p class="text-gray-600 mt-2">
+        Komponen terlengkap dengan harga sedalam lautan.
+      </p>
+    </header>
+
+    <!-- MAIN -->
+    <main class="container mx-auto my-10 px-4">
+      <h3 class="text-2xl font-semibold mb-6 border-l-4 border-sea-blue pl-3">
+        Katalog Komponen
+      </h3>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- CPU -->
+        <div
+          class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition"
+        >
+          <div
+            class="h-48 bg-gray-200 flex items-center justify-center text-gray-400 font-bold"
+          >
+            CPU IMAGE
+          </div>
+          <div class="p-4">
+            <span class="text-xs font-bold text-blue-500 uppercase"
+              >Processor</span
+            >
+            <h4 class="text-lg font-bold">Intel Core i9-13900K</h4>
+            <p class="text-sea-blue font-extrabold mt-2 text-xl">
+              Rp 9.500.000
+            </p>
+            <button
+              class="w-full mt-4 bg-sea-blue text-white py-2 rounded-lg hover:bg-blue-700"
+            >
+              Tambah ke Rakitan
+            </button>
+          </div>
+        </div>
+
+        <!-- GPU -->
+        <div
+          class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition"
+        >
+          <div
+            class="h-48 bg-gray-200 flex items-center justify-center text-gray-400 font-bold"
+          >
+            GPU IMAGE
+          </div>
+          <div class="p-4">
+            <span class="text-xs font-bold text-blue-500 uppercase"
+              >Graphic Card</span
+            >
+            <h4 class="text-lg font-bold">RTX 4070 Ti Super</h4>
+            <p class="text-sea-blue font-extrabold mt-2 text-xl">
+              Rp 14.200.000
+            </p>
+            <button
+              class="w-full mt-4 bg-sea-blue text-white py-2 rounded-lg hover:bg-blue-700"
+            >
+              Tambah ke Rakitan
+            </button>
+          </div>
+        </div>
+
+        <!-- RAM -->
+        <div
+          class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition"
+        >
+          <div
+            class="h-48 bg-gray-200 flex items-center justify-center text-gray-400 font-bold"
+          >
+            RAM IMAGE
+          </div>
+          <a href="build-guide.html">Build Guide</a>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
